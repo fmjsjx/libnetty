@@ -209,7 +209,6 @@ class LazyLoadingHttpRequestContextDecoder extends MessageToMessageDecoder<HttpO
         var currentCtx = this.currentCtx;
         this.currentCtx = null;
         var postDecoder = currentCtx.postDecoder;
-        currentCtx.postDecoder = null;
         var future = currentCtx.postDataFuture;
         currentCtx.postDataFuture = null;
         try {
